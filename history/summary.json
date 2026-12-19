@@ -4,22 +4,23 @@
     "url": "https://fullcontrolmtg.com",
     "icon": "https://icons.duckduckgo.com/ip3/fullcontrolmtg.com.ico",
     "slug": "full-control-mtg-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.72%",
     "time": 299,
     "timeDay": 224,
-    "timeWeek": 338,
-    "timeMonth": 311,
+    "timeWeek": 328,
+    "timeMonth": 310,
     "timeYear": 299,
     "dailyMinutesDown": {
       "2026-08-27": 8,
       "2026-08-26": 427,
       "2026-09-02": 56,
-      "2026-09-01": 163
+      "2026-09-01": 163,
+      "2026-12-19": 5
     }
   },
   {
@@ -27,7 +28,7 @@
     "url": "https://cube.fullcontrolmtg.com",
     "icon": "https://icons.duckduckgo.com/ip3/cube.fullcontrolmtg.com.ico",
     "slug": "full-control-mtg-cube-tracker-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -35,7 +36,7 @@
     "uptimeYear": "99.72%",
     "time": 252,
     "timeDay": 180,
-    "timeWeek": 225,
+    "timeWeek": 223,
     "timeMonth": 208,
     "timeYear": 252,
     "dailyMinutesDown": {
